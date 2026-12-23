@@ -1,0 +1,3 @@
+-keep class br.com.buchoxei.app.** { *; }
+-keep class com.getcapacitor.** { *; }
+-dontwarn com.google.android.gms.**

@@ -1,0 +1,24 @@
+{
+  "name": "bucho-xei-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Plataforma completa de Delivery, Cardápio Digital, Gestão e App Android BUCHO XEI! (padrão inicial: Catolé do Rocha - PB - Brasil)",
+  "scripts": {
+    "install:all": "npm --prefix apps/customer-web install && npm --prefix apps/admin-panel install && npm --prefix apps/android install",
+    "dev:customer": "npm --prefix apps/customer-web run dev",
+    "dev:admin": "npm --prefix apps/admin-panel run dev",
+    "dev:api": "npm --prefix backend/api run dev",
+    "build:customer": "npm --prefix apps/customer-web run build",
+    "build:admin": "npm --prefix apps/admin-panel run build",
+    "build:all": "npm run build:customer && npm run build:admin",
+    "test:unit": "node --test tests/unit/test_cart_and_pix.mjs",
+    "test:static": "python3 tests/static/validate_project.py",
+    "test:e2e": "pytest tests/e2e/customer_flow.spec.py",
+    "android:sync": "npm run build:customer && npm --prefix apps/android exec cap sync android",
+    "android:open": "npm --prefix apps/android exec cap open android"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+coverage/
+apps/android/android/.gradle/
+apps/android/android/app/build/
+apps/android/android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Env & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

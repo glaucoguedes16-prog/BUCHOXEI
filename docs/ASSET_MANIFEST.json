@@ -1,0 +1,597 @@
+{
+  "project": "BUCHO XEI!",
+  "default_location": "Catolé do Rocha - Paraíba - Brasil",
+  "replaced_third_party_images": [
+    {
+      "removed_id": "1660db1f",
+      "removed_file": "UrbanEats-main/food images/1660db1f-ad77-4471-9920-ca260394a490.png",
+      "replacement_file": "assets/food-images/prato-artesanal-01.png",
+      "dimensions": [
+        901,
+        602
+      ],
+      "sha256": "83dc9119a76dc75805ccc182f24ee2a058c949f03241832d8e862c8509f6cc98",
+      "origin": "Gerada internamente via Python/Pillow para BUCHO XEI! (sem marcas de terceiros)"
+    },
+    {
+      "removed_id": "c67f94a3",
+      "removed_file": "UrbanEats-main/food images/c67f94a3-6f23-46c7-8c1d-e8aaa64eabc7.png",
+      "replacement_file": "assets/food-images/prato-artesanal-02.png",
+      "dimensions": [
+        421,
+        495
+      ],
+      "sha256": "9b9a35b8a78119d1dbae766eea7dcdd2ac6b3a513b76a5019167206581993882",
+      "origin": "Gerada internamente via Python/Pillow para BUCHO XEI! (sem marcas de terceiros)"
+    }
+  ],
+  "preserved_food_images": [
+    {
+      "file": "assets/food-images/1943a673-fcdf-475a-8740-557851fc78c3.png",
+      "bytes": 765398,
+      "dimensions": [
+        643,
+        492
+      ],
+      "format": "PNG",
+      "sha256": "2bca4368d570ae7099121dd55921a4908fefc27554d038bc2a4f367ef474ba14"
+    },
+    {
+      "file": "assets/food-images/22036300-014b-4d10-90e2-3e532611eef8.png",
+      "bytes": 669809,
+      "dimensions": [
+        666,
+        437
+      ],
+      "format": "PNG",
+      "sha256": "e313f9e39fd9ede0e5b168d06f98e89c7093739e829ee7003c775f01862471c6"
+    },
+    {
+      "file": "assets/food-images/2598856a-2e23-4aa1-81a9-6494839d0df4.png",
+      "bytes": 557688,
+      "dimensions": [
+        636,
+        518
+      ],
+      "format": "PNG",
+      "sha256": "7630babdd0e18669a83ce78671fbb07af10d2503615289f42b5584a867d497b5"
+    },
+    {
+      "file": "assets/food-images/2946a1a6-00af-416a-b17e-bcfefc73794e.png",
+      "bytes": 640792,
+      "dimensions": [
+        496,
+        496
+      ],
+      "format": "PNG",
+      "sha256": "7e2562624adb029c830ad28b28cf847d9d0b9e4c21a2d095a88c63b64645daf7"
+    },
+    {
+      "file": "assets/food-images/2b4c713d-f0b3-45e7-ad0d-48cf5d21c79e.png",
+      "bytes": 563809,
+      "dimensions": [
+        496,
+        459
+      ],
+      "format": "PNG",
+      "sha256": "bbd4c0182d3fc89643fe015d756ba1ba6e229a0a7cd57e202df9484a0ea75106"
+    },
+    {
+      "file": "assets/food-images/2fd9163b-d986-48df-836b-a3b98e9d3bc3.png",
+      "bytes": 369190,
+      "dimensions": [
+        384,
+        411
+      ],
+      "format": "PNG",
+      "sha256": "2af042a1012cd32893b7798af70d44ae583f03d3f03800ee9857a9bdcb773c30"
+    },
+    {
+      "file": "assets/food-images/397df93e-c207-49d3-a511-41541b2db26c.png",
+      "bytes": 669542,
+      "dimensions": [
+        497,
+        496
+      ],
+      "format": "PNG",
+      "sha256": "0994cda0a5a975e8ffec107b7a4a5e17ac96d355b0a1d87b86a9aa1bf7058145"
+    },
+    {
+      "file": "assets/food-images/4171314a-b056-4a88-bf7f-c6800fd60e14.png",
+      "bytes": 459269,
+      "dimensions": [
+        547,
+        427
+      ],
+      "format": "PNG",
+      "sha256": "b2def2fab3272448fa0d9bcbd9067565492610bf65c972146218fdc9a53195f4"
+    },
+    {
+      "file": "assets/food-images/480de816-0e30-4569-9b31-3e3347ca39d8.png",
+      "bytes": 648392,
+      "dimensions": [
+        550,
+        505
+      ],
+      "format": "PNG",
+      "sha256": "a7b8a4bdc663df8194aec6f1e0838d7079df5e63cc7ecb0f59b7cd25cac0cf58"
+    },
+    {
+      "file": "assets/food-images/51863dc8-e0d8-4359-89d2-c58608f812cc.png",
+      "bytes": 574410,
+      "dimensions": [
+        495,
+        495
+      ],
+      "format": "PNG",
+      "sha256": "7916b5fb82fdfe16af6abf67ca219399dd736e5d2a52f46175a2da49d5196e7d"
+    },
+    {
+      "file": "assets/food-images/53aa0882-96c3-4b28-bb8b-d52f223450a0.png",
+      "bytes": 792892,
+      "dimensions": [
+        638,
+        554
+      ],
+      "format": "PNG",
+      "sha256": "cb4ca834a7e3c4f98831fdc2e1ab7e30cef8534126028234e7ba1b9230ce356a"
+    },
+    {
+      "file": "assets/food-images/55311a37-6691-42c8-81af-0f76ed692c09.png",
+      "bytes": 315095,
+      "dimensions": [
+        419,
+        495
+      ],
+      "format": "PNG",
+      "sha256": "022f30e3522bc214e7939fb82586e1c1cc84cdb6f680c6e4858930c4af4d6128"
+    },
+    {
+      "file": "assets/food-images/5c7ddfeb-eda1-4a3b-ba2e-27f68e0537c3.png",
+      "bytes": 509369,
+      "dimensions": [
+        502,
+        499
+      ],
+      "format": "PNG",
+      "sha256": "fa84f5d3e27e2eb6ed00f08fb5c8f491ba2d2101bdf68b0aad3b651fd85758a2"
+    },
+    {
+      "file": "assets/food-images/642617c5-4906-48f0-8ffd-d0286494af1c.png",
+      "bytes": 571878,
+      "dimensions": [
+        494,
+        495
+      ],
+      "format": "PNG",
+      "sha256": "897651c089b0cfcd3214d3adbe57adf6b4059ce4704d63a86b850e9d21f4e215"
+    },
+    {
+      "file": "assets/food-images/6883ae79-f5a8-4142-a2a4-b8f323dca1c0.png",
+      "bytes": 413383,
+      "dimensions": [
+        504,
+        376
+      ],
+      "format": "PNG",
+      "sha256": "cee4669141cf3f6f12b1e74d8a12fc2d48c5147b07cd391171db3626274f94d4"
+    },
+    {
+      "file": "assets/food-images/73558601-db4f-4d70-a5dc-b4164315ab12.png",
+      "bytes": 369569,
+      "dimensions": [
+        642,
+        494
+      ],
+      "format": "PNG",
+      "sha256": "3128f12b092aea28fbd95609bca1ee6519c683fd221c59d924fe0555a7f5e249"
+    },
+    {
+      "file": "assets/food-images/7975f68b-097f-4717-bcc1-41afd2daac76.png",
+      "bytes": 502551,
+      "dimensions": [
+        419,
+        538
+      ],
+      "format": "PNG",
+      "sha256": "db6fd83914c8de5dc489c06d6e825fa1792e99942ed505b6b49a4d9338c16b57"
+    },
+    {
+      "file": "assets/food-images/8831be49-e1f5-4464-84d5-faac6644d382.png",
+      "bytes": 605124,
+      "dimensions": [
+        496,
+        495
+      ],
+      "format": "PNG",
+      "sha256": "a64c651d34153bf7b0fcdac2ab5f0477783c4a182170f3c83f174b049a6de188"
+    },
+    {
+      "file": "assets/food-images/8e9182da-4493-42aa-b3c8-fe20a16e7676.png",
+      "bytes": 310266,
+      "dimensions": [
+        399,
+        369
+      ],
+      "format": "PNG",
+      "sha256": "d3917945f3cd0f56dd3cd8fbd48d19c25c942c64b6faf426b49a8f4e65727720"
+    },
+    {
+      "file": "assets/food-images/97698102-a7b7-4550-bf7e-068c020a47b1.png",
+      "bytes": 406881,
+      "dimensions": [
+        494,
+        492
+      ],
+      "format": "PNG",
+      "sha256": "a4cccfb0193e5ca9439864cd63d0b0676802066c19d82a2f0b975d99ac2b701c"
+    },
+    {
+      "file": "assets/food-images/97ab75dd-57a6-49b9-884a-04d02d1541d5.png",
+      "bytes": 488616,
+      "dimensions": [
+        587,
+        479
+      ],
+      "format": "PNG",
+      "sha256": "684db49d6824e4f9b838922ca1611d6ea5494589cd09a0d08e5f887ad23d940a"
+    },
+    {
+      "file": "assets/food-images/ac3192be-16db-4679-898e-dadde44a24d7.png",
+      "bytes": 526680,
+      "dimensions": [
+        492,
+        493
+      ],
+      "format": "PNG",
+      "sha256": "abcc4c7f5c0e74fc8dd69167eb52cd9b7afe6cd5c4463d71475b5a550c4e47c4"
+    },
+    {
+      "file": "assets/food-images/ae45860d-c4e0-4b79-a189-a1e765da8a39.png",
+      "bytes": 556964,
+      "dimensions": [
+        566,
+        515
+      ],
+      "format": "PNG",
+      "sha256": "8f0ed7470cd6b8060fe8199009af8180c6d91a4f2349ccf65676332b28ed0699"
+    },
+    {
+      "file": "assets/food-images/b971d8ba-d8cc-4294-a40d-ca0d0e322b35.png",
+      "bytes": 670076,
+      "dimensions": [
+        660,
+        432
+      ],
+      "format": "PNG",
+      "sha256": "6624258a33a35a453f86cf0e6186a9c4bc990edd896be8acbc70d91d6ce36cc8"
+    },
+    {
+      "file": "assets/food-images/b9a5570d-6d50-4d5d-b41e-13c8b7f9353f.png",
+      "bytes": 643323,
+      "dimensions": [
+        523,
+        543
+      ],
+      "format": "PNG",
+      "sha256": "935c62f6c273e29bd578b5899c6d17ba49f887d534b6a984d82a7369a7bf4b5b"
+    },
+    {
+      "file": "assets/food-images/c36b781a-3348-4219-aaf1-369a93c0a2db.png",
+      "bytes": 658806,
+      "dimensions": [
+        709,
+        529
+      ],
+      "format": "PNG",
+      "sha256": "afca85abf5abb837b368ec34532351c72611be156f2b69943614c6dd1698f2ae"
+    },
+    {
+      "file": "assets/food-images/c67806f5-967e-41a7-813d-b0e1934d170f.png",
+      "bytes": 633128,
+      "dimensions": [
+        635,
+        511
+      ],
+      "format": "PNG",
+      "sha256": "36c8979d2f114331d43af494755bdda1b1a2d5e016c49f2552b7bda1629c3b4e"
+    },
+    {
+      "file": "assets/food-images/ca569e94-d12a-4867-ad2a-467e0f12ede2.png",
+      "bytes": 813376,
+      "dimensions": [
+        701,
+        518
+      ],
+      "format": "PNG",
+      "sha256": "db155a901acb0777f5d0c61faca73393174f73ce3246038563ad2c10c9f7cc10"
+    },
+    {
+      "file": "assets/food-images/d62d5178-c6ee-4931-a22c-2ff986fdf42f.png",
+      "bytes": 881380,
+      "dimensions": [
+        636,
+        637
+      ],
+      "format": "PNG",
+      "sha256": "d8e8966b08be4717dcc5a7b3411d97212a157e46d79a1b3d38d530e73df5ab5b"
+    },
+    {
+      "file": "assets/food-images/dc243b43-5bc5-4ff9-97bc-ff123adfbac5.png",
+      "bytes": 412835,
+      "dimensions": [
+        502,
+        434
+      ],
+      "format": "PNG",
+      "sha256": "6a13e768e44d2cde7670372dcf20bc9388eb915d6ce8e6c2982fd4277c8aae26"
+    },
+    {
+      "file": "assets/food-images/eb6e415d-2d53-4bfa-8f49-24dcb7abffdb.png",
+      "bytes": 587126,
+      "dimensions": [
+        612,
+        514
+      ],
+      "format": "PNG",
+      "sha256": "369da41d6d1d1ff4387968e065c9bd5012cc4e77179984f49f3ddae993384012"
+    },
+    {
+      "file": "assets/food-images/f7efe1a9-d9b6-4259-b49f-094032fc6665.png",
+      "bytes": 643739,
+      "dimensions": [
+        510,
+        528
+      ],
+      "format": "PNG",
+      "sha256": "ebbea4c8b2834a1c5d86ce88865346f72740d62f7b36fda48d9f8a89dd438026"
+    },
+    {
+      "file": "assets/food-images/f7faea69-bf5b-44ba-bb89-3f59987d6715.png",
+      "bytes": 528085,
+      "dimensions": [
+        604,
+        507
+      ],
+      "format": "PNG",
+      "sha256": "9e340e6e6552dafea4f7dd8a3473ca21d76544fe85e788facf8720561410f8ec"
+    }
+  ],
+  "preserved_ui_assets": [
+    {
+      "file": "apps/customer-web/src/assets/add_icon_green.png",
+      "bytes": 810,
+      "sha256": "89ee5d9c64ff5cfac69e229ee7c13e8e5474b2b9712fb09ada1431a6b802db6c"
+    },
+    {
+      "file": "apps/customer-web/src/assets/add_icon_white.png",
+      "bytes": 1656,
+      "sha256": "d3b56fceedf745782f9401e78e5317dbb3549c5ee2e52c858ab4ae76d86c9245"
+    },
+    {
+      "file": "apps/customer-web/src/assets/biryani.png",
+      "bytes": 106305,
+      "sha256": "02ad028d4bbc9843fe363b4aff86063f4a00e4d17c8f05886d926ee19e9c29df"
+    },
+    {
+      "file": "apps/customer-web/src/assets/burger.png",
+      "bytes": 97408,
+      "sha256": "71f947e7417f2b03d596fb640e31ba80a247d9d7ff604e0d06fd0f8e53c1f7aa"
+    },
+    {
+      "file": "apps/customer-web/src/assets/cakes.jpg",
+      "bytes": 175784,
+      "sha256": "be8c75c49354eac6c6932e28592091646492fd7a84ec38da5f6f359e7b41f276"
+    },
+    {
+      "file": "apps/customer-web/src/assets/cakes.png",
+      "bytes": 57847,
+      "sha256": "28b47665f173e4c762bb2046fba4a6dfbebf19c82b7e0ffeae1b62961638335d"
+    },
+    {
+      "file": "apps/customer-web/src/assets/cart.png",
+      "bytes": 15111,
+      "sha256": "f3e44e6b6d89ecfc7ff94bd592111bb71bf91d019af7b893d4fa5a0be600245b"
+    },
+    {
+      "file": "apps/customer-web/src/assets/contact-bg.png",
+      "bytes": 2349548,
+      "sha256": "64fe4c5d1d1717e6aa33b38ebe4ce6fa2d827187578d39dec88db811b6902ae1"
+    },
+    {
+      "file": "apps/customer-web/src/assets/delivery.png",
+      "bytes": 38022,
+      "sha256": "0936819a0b071af7e078fc757c13e9439a2be31a655a3ac66ced40f74aa18095"
+    },
+    {
+      "file": "apps/customer-web/src/assets/header.png",
+      "bytes": 4122145,
+      "sha256": "22a03cd5486d0a1d9fce46af40bf24e7d7ea8bb445a2baf5ceca74d39e4239e9"
+    },
+    {
+      "file": "apps/customer-web/src/assets/header_img.png",
+      "bytes": 1814649,
+      "sha256": "27b56d46ae1f5a395142e86f36344e3c1867f17bfaf950b602fcf33290632c61"
+    },
+    {
+      "file": "apps/customer-web/src/assets/hero-bg.png",
+      "bytes": 2770953,
+      "sha256": "d2f1450ec29c799b13f946b66fdbc4df02b6956800ba9963467837e7f7144d3a"
+    },
+    {
+      "file": "apps/customer-web/src/assets/icecream.jpg",
+      "bytes": 106006,
+      "sha256": "54a787558bccbcfdd072269377cd2659773f95e3a7989df63328780c92362045"
+    },
+    {
+      "file": "apps/customer-web/src/assets/icecream.png",
+      "bytes": 88430,
+      "sha256": "d67f346eaa77f1f3143e760769af53d0d5f1afd99e732318923dfde3b754bdb8"
+    },
+    {
+      "file": "apps/customer-web/src/assets/icecream1.png",
+      "bytes": 98535,
+      "sha256": "888f7e300b14b7b9ca4db625b64a8a4674ffef618c653cfdd92b777824e7de12"
+    },
+    {
+      "file": "assets/original-unused/login.jpeg",
+      "bytes": 10334197,
+      "sha256": "d6345eb5f9081b1bced0111102a2b4ce232ee7abffaabd2869e969161ba7d7a5"
+    },
+    {
+      "file": "apps/customer-web/src/assets/pizza.png",
+      "bytes": 100411,
+      "sha256": "b683c10a6e4f0165eb37e4772b0fb3545b4ec07c6f18ecfbaad423fd07d1c520"
+    },
+    {
+      "file": "apps/customer-web/src/assets/profile.png",
+      "bytes": 19456,
+      "sha256": "def15e8db87d742ae39a15dc62c55e877f88b7f7c058a6bb108f95f2df471605"
+    },
+    {
+      "file": "apps/customer-web/src/assets/rating_starts.png",
+      "bytes": 756,
+      "sha256": "ce117cc329a721196fe9048205c9a6a16154041900f660ca13e4122197f9bafb"
+    },
+    {
+      "file": "apps/customer-web/src/assets/remove_icon_red.png",
+      "bytes": 629,
+      "sha256": "621ee046fe4f7a150c1b9740ed145b3e32bfb481bbb82d63dda5108d804ac4ce"
+    },
+    {
+      "file": "apps/customer-web/src/assets/rolls.png",
+      "bytes": 85996,
+      "sha256": "df8a6a2b08e28a0499c5ebdc92657e7eabe800fb275a25298bcd621a542f5f5c"
+    },
+    {
+      "file": "apps/customer-web/src/assets/salad.png",
+      "bytes": 95523,
+      "sha256": "ef7ccc2cc84a7cd424390135f9b6fbd065bac7bfdd73d8e7bd6e53c503e8c1c9"
+    },
+    {
+      "file": "apps/admin-panel/src/assets/login-bg.png",
+      "bytes": 2349548,
+      "sha256": "64fe4c5d1d1717e6aa33b38ebe4ce6fa2d827187578d39dec88db811b6902ae1"
+    },
+    {
+      "file": "apps/admin-panel/src/assets/parcel.png",
+      "bytes": 13223,
+      "sha256": "2e45c0296636fdb6ff75865c73952c7316223528f91452094cfe5db1f7b83d95"
+    },
+    {
+      "file": "apps/admin-panel/src/assets/upload.png",
+      "bytes": 17641,
+      "sha256": "3eb054be62047a6396b5cbd8c0ac5ab5f828f5f4bb4baa08266d4f1404111ce9"
+    },
+    {
+      "file": "docs/referencia-base/system-architecture.jpg",
+      "bytes": 71740,
+      "sha256": "a0d0722808e8dfb0558297bc85b061f31d78b5b13f8598056df5a4b39e60d550"
+    },
+    {
+      "file": "docs/referencia-base/user-journey.png",
+      "bytes": 16262,
+      "sha256": "8ebc21c6dc3c7f3af5a3da28bbf54b3d0c2492c07c7302e45286eccce07c31cf"
+    }
+  ],
+  "brand_assets_generated": [
+    {
+      "file": "assets/brand/bucho-xei-icon-1024.png",
+      "bytes": 84903,
+      "sha256": "f5565f7f3422ed5f2cc10d33530f786b3a420b816ba6e574895edbb420208871"
+    },
+    {
+      "file": "assets/brand/bucho-xei-logo.png",
+      "bytes": 35776,
+      "sha256": "4434618a76b6607816bc9aa22f72c57e84cc92a6ae1b226deaed9d2bdc80a89c"
+    },
+    {
+      "file": "apps/customer-web/public/icons/apple-touch-icon.png",
+      "bytes": 10994,
+      "sha256": "7bd81f90e9c33025e4c104818b232e288b8b7b2d7dccd41ac552d2406d7de0a5"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-128.png",
+      "bytes": 7117,
+      "sha256": "a2403735ed3fb5d475bb0ce01fe81d57e565001ee12aef42603c9eaf3ee1a42b"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-144.png",
+      "bytes": 8350,
+      "sha256": "8fae63bd0e2dbbe45530d3ce45503920eaaf2a8d454a61a1dfb7fde8028918c5"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-152.png",
+      "bytes": 8760,
+      "sha256": "202c48747509aadbb0025a5b6672d9471bf76a54e28255269a59463a350ae14e"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-192.png",
+      "bytes": 11520,
+      "sha256": "f95d419923e51c990671b075fece19f41928f1981227877acc45b16c9c943561"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-384.png",
+      "bytes": 25461,
+      "sha256": "eaae235e3a703803cf31590df4eb191a7da2702517ebe1649a38390de5d87632"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-512.png",
+      "bytes": 35776,
+      "sha256": "4434618a76b6607816bc9aa22f72c57e84cc92a6ae1b226deaed9d2bdc80a89c"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-72.png",
+      "bytes": 3822,
+      "sha256": "304080ac73d71a90952b47dea7d0d6f8d7c6a2abb6660e5b38a5e7693ace516a"
+    },
+    {
+      "file": "apps/customer-web/public/icons/icon-96.png",
+      "bytes": 5084,
+      "sha256": "56dbaf778f9ecf38572ab6271408481d46c8920e2b05525c5017a4daf0dcf706"
+    },
+    {
+      "file": "apps/customer-web/public/icons/maskable-192.png",
+      "bytes": 12071,
+      "sha256": "59b022e030d11fef64bc60d4cdf28caf867b1640f9864830d8390ebdfa619cec"
+    },
+    {
+      "file": "apps/customer-web/public/icons/maskable-512.png",
+      "bytes": 38415,
+      "sha256": "4f1e67f9b9a9eb4d1372c22e76c22eba43505987556cdeff6d96bd3abc57ae4b"
+    },
+    {
+      "file": "apps/admin-panel/public/icons/apple-touch-icon.png",
+      "bytes": 10994,
+      "sha256": "7bd81f90e9c33025e4c104818b232e288b8b7b2d7dccd41ac552d2406d7de0a5"
+    },
+    {
+      "file": "apps/admin-panel/public/icons/icon-192.png",
+      "bytes": 11520,
+      "sha256": "f95d419923e51c990671b075fece19f41928f1981227877acc45b16c9c943561"
+    },
+    {
+      "file": "apps/admin-panel/public/icons/icon-512.png",
+      "bytes": 35776,
+      "sha256": "4434618a76b6607816bc9aa22f72c57e84cc92a6ae1b226deaed9d2bdc80a89c"
+    },
+    {
+      "file": "apps/admin-panel/public/icons/maskable-192.png",
+      "bytes": 12071,
+      "sha256": "59b022e030d11fef64bc60d4cdf28caf867b1640f9864830d8390ebdfa619cec"
+    },
+    {
+      "file": "apps/admin-panel/public/icons/maskable-512.png",
+      "bytes": 38415,
+      "sha256": "4f1e67f9b9a9eb4d1372c22e76c22eba43505987556cdeff6d96bd3abc57ae4b"
+    }
+  ],
+  "excluded_files": [
+    "UrbanEats-main/.DS_Store (metadado macOS)",
+    "UrbanEats-main/schema.json (resposta de erro Invalid API key)",
+    "UrbanEats-main/UrbanEats/src/assets/logo.png (substituída por identidade BUCHO XEI!)",
+    "UrbanEats-main/adminpanel/src/assets/logo.png (substituída por identidade BUCHO XEI!)",
+    "UrbanEats-main/food images/1660db1f-ad77-4471-9920-ca260394a490.png (substituída)",
+    "UrbanEats-main/food images/c67f94a3-6f23-46c7-8c1d-e8aaa64eabc7.png (substituída)"
+  ]
+}

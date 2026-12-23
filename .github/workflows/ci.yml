@@ -1,0 +1,37 @@
+name: BUCHO XEI! CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Static validation
+        run: python3 tests/static/validate_project.py
+
+      - name: Unit tests (cart, coupons & Pix EMV)
+        run: node --test tests/unit/test_cart_and_pix.mjs
+
+      - name: Build Customer Web PWA
+        working-directory: apps/customer-web
+        run: npm install --no-audit --no-fund && npm run build
+
+      - name: Build Admin Panel PWA
+        working-directory: apps/admin-panel
+        run: npm install --no-audit --no-fund && npm run build

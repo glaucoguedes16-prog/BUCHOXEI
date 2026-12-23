@@ -1,0 +1,38 @@
+project_id = "bucho-xei"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/email-verified", "http://localhost:5173/reset-password", "http://localhost:5174/reset-password", "https://buchoxei.com.br/**"]
+enable_signup = true
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"
+
+[functions.create-payment-intent]
+verify_jwt = true
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.order-notifications]
+verify_jwt = true
+
+[functions.validate-coupon]
+verify_jwt = false
