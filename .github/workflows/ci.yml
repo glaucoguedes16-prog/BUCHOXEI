@@ -1,37 +1,59 @@
+
 name: BUCHO XEI! CI
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
+
+permissions:
+  contents: read
 
 jobs:
   validate-and-build:
+    name: Validate, Test and Build
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install Pillow
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: |
+            apps/customer-web/package-lock.json
+            apps/admin-panel/package-lock.json
 
       - name: Static validation
-        run: python3 tests/static/validate_project.py
+        run: python tests/static/validate_project.py
 
       - name: Unit tests (cart, coupons & Pix EMV)
         run: node --test tests/unit/test_cart_and_pix.mjs
 
       - name: Build Customer Web PWA
         working-directory: apps/customer-web
-        run: npm install --no-audit --no-fund && npm run build
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
 
       - name: Build Admin Panel PWA
         working-directory: apps/admin-panel
-        run: npm install --no-audit --no-fund && npm run build
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
